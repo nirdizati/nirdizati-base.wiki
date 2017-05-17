@@ -1,0 +1,34 @@
+:img: wiki
+
+image:http://kodu.ut.ee/~ilyav/img/nirdizati-logo.jpg[align="center", height="200", float=right]
+
+
+Welcome to the Nirdizati wiki! You can find topics in the sidebar on the right.
+
+[[quick-navigation]]
+== Quick navigation
+
+[width="99%",options="header",]
+|====
+|Overview |What it does |Community|Technical Documentation
+
+|image:http://kodu.ut.ee/~ilyav/img/Overview.png[link="About-Nirdizati",align="center"]
+|image:http://kodu.ut.ee/~ilyav/img/UI.png[link="UI-Description",align="center"]
+|image:http://kodu.ut.ee/~ilyav/img/collaboration.png[link="Community",align="center"]
+|image:http://kodu.ut.ee/~ilyav/img/docs.png[link="Technical-documentation",align="center"]
+
+|link:About-Nirdizati[Vision - why Nirdizati?]
+|link:UI-Description[What it does? UI description]
+|link:Community[Community]
+|link:Technical-documentation[Technical Documentation]
+
+|Introducing Nirdizati - why it's built and what it does 
+|How it works
+|News, project management and contibuting
+|Detailed technical documentation on Nirdizati
+
+|====
+
+Nirdizati is a dashboard-based predictive process monitoring engine for running business processes. The dashboard is updated periodically based on incoming streams of events. However, unlike classical monitoring dashboards, Nirdizati does not focus on showing the current state of business process executions, but also their future state (e.g. when will each case finish). On the backend. Nirdizati uses predictive models pre-trained using data about historical process execution.
+
+Nirdizati is a joint effort by http://sep.cs.ut.ee[University of Tartu]'s and https://www.qut.edu.au/research/research-projects/bpm[Queensland University of Technology]'s Business Process Management research groups. The original developer behind Nirdizati is https://www.linkedin.com/in/rozumnyi[Andrii Rozumnyi]. Credits also go to https://scholar.google.com.au/citations?user=xRa_fyMAAAAJ&hl=en[Ilya Verenich], http://www.marcellolarosa.com/[Marcello La Rosa], http://kodu.ut.ee/~dumas[Marlon Dumas], https://scholar.google.com.au/citations?user=UQZ22uQAAAAJ&hl=en[Irene Teinemaa], https://scholar.google.com.au/citations?user=Jo9fNKEAAAAJ&hl=en[Fabrizio Maggi], and Simon Raboczi, among others. The tool has also benefitted from joint work with https://scholar.google.com.au/citations?user=XkRvCC4AAAAJ&hl=en[Niek Tax] (Eindhoven University of Technology) and https://scholar.google.com.au/citations?user=9NqTz_EAAAAJ&hl=en[Chiara di Francescomarino] (FBK Trento).

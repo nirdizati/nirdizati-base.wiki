@@ -1,0 +1,4 @@
+On the backend. Nirdizati uses predictive models based on the methods published in the past couple of years:
+* [Complex Symbolic Sequence Encodings for Predictive Monitoring of Business Processes](https://eprints.qut.edu.au/87229/1/BPM2014.pdf) In Proceedings of BPM'2015 ([source code](https://github.com/annitrolla/Sequence-Encodings-for-Predictive-Monitoring))
+* [Predictive Business Process Monitoring with Structured and Unstructured Data](https://kodu.ut.ee/~dumas/pubs/bpm2016predictivemonitoring.pdf) In Proceedings of BPM'2016 ([source code](https://github.com/irhete/PredictiveMonitoringWithText))
+* (upcoming) [Predictive Business Process Monitoring with LSTM Neural Networks](https://arxiv.org/pdf/1612.02130.pdf) In Proceedings of CAiSE'2017 ([source code](https://verenich.github.io/ProcessSequencePrediction/))
