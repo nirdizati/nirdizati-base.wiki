@@ -1,6 +1,6 @@
 :img: wiki
 
-image:http://kodu.ut.ee/~ilyav/img/nirdizati-logo.png[align="center", height="200", float=right]
+image:http://kodu.ut.ee/~ilyav/img/nirdizati-logo.png[align="center", height="100", float=right]
 
 
 Welcome to the Nirdizati wiki! You can find topics in the sidebar on the right.
