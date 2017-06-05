@@ -2,5 +2,5 @@ The replayer streams an event log in the order of timestamps (i.e. events are st
 
 <p align="center">
   <b>Framework architecture:</b><br>
-<img src="http://kodu.ut.ee/~ilyav/img/architecture.png" width="480">
+<img src="http://kodu.ut.ee/~ilyav/img/architecture.png" width="600">
 </p>
